@@ -51,6 +51,5 @@ A real-time chat application built using the PERN Stack (PostgreSQL, Express, Re
 -  Dark mode UI
 -  User search feature
 -  Mobile app version (React Native)
-Purnima Gangwar 👩‍💻
-
+ 
 ## THANK YOU!
