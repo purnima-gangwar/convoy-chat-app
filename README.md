@@ -1,4 +1,4 @@
-# 💬 Convoy Chat App
+# Project - Convoy Chat App
 
 A real-time chat application built using the PERN Stack (PostgreSQL, Express, React, Node.js) with Socket.IO for real-time communication and Prisma ORM.
 
