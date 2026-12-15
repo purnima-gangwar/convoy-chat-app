@@ -34,7 +34,7 @@ A real-time chat application built using the PERN Stack (PostgreSQL, Express, Re
 - cd frontend
 - npm install
 
-5. Setup environment variables (Create a .env file in backend):
+5. Setup environment variables (Create a .env file in backend) :
 - DATABASE_URL= 
 - JWT_SECRET= 
 
