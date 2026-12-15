@@ -23,7 +23,7 @@ A real-time chat application built using the PERN Stack (PostgreSQL, Express, Re
 
 ---
 
-## ⚙️ Setup:
+## ⚙️ Setup
 ### 1. Clone repo : git clone https://github.com/purnima-gangwar/Convoy-ChatApp.git
 
 2. Install backend dependencies : 
@@ -38,7 +38,7 @@ A real-time chat application built using the PERN Stack (PostgreSQL, Express, Re
 - DATABASE_URL= 
 - JWT_SECRET= 
 
-# Run the Project :
+# Run the Project 
 - Backend: npm run dev
 - Frontend : npm run dev
 
